@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Create Shopping List{% endblock title %}
+
+{% block content %}
+<div class="container mt-5 d-flex justify-content-center">
+    <div class="card shadow p-4" style="width: 400px;">
+        <h1 class="h4 mb-4 text-center">Create New Shopping List</h1>
+        <form action="{% url 'shop:create' %}" method="post">
+            {% csrf_token %}
+            <!-- Name Field -->
+            <div class="mb-3">
+                <label for="id_name" class="form-label">Name</label>
+                <input 
+                    type="text" 
+                    name="name" 
+                    id="id_name" 
+                    class="form-control" 
+                    placeholder="Enter list name" 
+                    required>
+            </div>
+            <!-- Submit Button -->
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary w-100">Create</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock content %}

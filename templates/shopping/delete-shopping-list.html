@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Delete Shopping List{% endblock title %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card shadow-lg">
+        <div class="card-header bg-danger text-white">
+            <h3 class="mb-0">Delete Shopping List</h3>
+        </div>
+        <div class="card-body">
+            <form action="{% url 'shop:delete' shoplist.id %}" method="post">
+                {% csrf_token %}
+                <p>Do you want to delete the shopping list <strong>{{ shoplist.name }}</strong>?</p>
+
+                <div class="d-flex justify-content-between">
+                    <a href="{% url 'shop:list' %}" class="btn btn-secondary btn-sm">Cancel</a>
+                    <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock content %}

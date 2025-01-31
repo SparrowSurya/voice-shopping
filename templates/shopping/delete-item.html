@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}
+Delete Item from List
+{% endblock title %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header">
+            <h5 class="card-title">Delete Item</h5>
+        </div>
+        <div class="card-body">
+            <form action="{% url 'shop:delete-item' shopitem.shoplist.id shopitem.id %}" method="post">
+                {% csrf_token %}
+                <p class="card-text">Are you sure you want to delete the item <strong>{{ shopitem.name }}</strong>?</p>
+                <div class="d-flex justify-content-between">
+                    <button type="submit" class="btn btn-danger">Delete</button>
+                    <a href="{% url 'shop:checklist' shopitem.shoplist.id %}" class="btn btn-secondary">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock content %}

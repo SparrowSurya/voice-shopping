@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Shopping List{% endblock title %}
+
+{% block content %}
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Shopping List: {{ shoplist.name }}</h2>
+
+    <!-- Form for marking items as purchased -->
+    <form action="{% url "shop:checklist" shoplist.id %}" method="post">
+        {% csrf_token %}
+        <div class="list-group mb-4">
+            {% for item in items %}
+                <div class="list-group-item d-flex justify-content-between align-items-center">
+                    <label class="form-check-label">
+                        <input
+                            type="checkbox"
+                            class="form-check-input me-2"
+                            name="items"
+                            value="{{ item.id }}"
+                            {% if item.purchased %}checked disabled{% endif %}
+                        >
+                        {{ item.name }} ({{ item.quantity }} {{ item.unit }})
+                    </label>
+                    {% if item.purchased %}
+                        <span class="badge bg-success">Purchased</span>
+                    {% endif %}
+                </div>
+            {% empty %}
+                <div class="list-group-item text-center">
+                    No items in this shopping list.
+                </div>
+            {% endfor %}
+        </div>
+
+        <!-- Buttons for Done and Cancel -->
+        <div class="d-flex justify-content-between">
+            <a href="{% url 'shop:list' %}" class="btn btn-secondary">Cancel</a>
+            <button type="submit" class="btn btn-primary">Done</button>
+        </div>
+    </form>
+</div>
+{% endblock content %}

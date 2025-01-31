@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block head %}
+<link rel="stylesheet" href={% static 'css/record.css' %}>
+
+<style>
+.audio-visualizer {
+    background-color: #1c1e21;
+    border: 1px solid #343a40;
+}
+
+.timer .icon {
+    font-size: 1.2rem;
+    color: #adb5bd;
+}
+
+.timer #time {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#message-container .alert {
+    min-width: 250px;
+    max-width: 300px;
+    font-size: 0.9rem;
+    border-radius: 0.25rem;
+    opacity: 0.9;
+    animation: fade-in-out 4s ease-in-out;
+}
+
+@keyframes fade-in-out {
+    0% { opacity: 0; transform: translateY(-20px); }
+    10% { opacity: 0.9; transform: translateY(0); }
+    90% { opacity: 0.9; }
+    100% { opacity: 0; transform: translateY(-20px); }
+}
+
+</style>
+{% endblock head %}
+
+{% block title %}Record{% endblock title %}
+
+{% block content %}
+<div class="container vh-100 d-flex flex-column justify-content-center align-items-center bg-dark text-light">
+    <header class="text-center mb-4">
+        <h1 class="display-4 text-white">Voice Assistant</h1>
+        <p class="text-muted text-center mt-3">Use voice command to manage shoplist.</p>
+    </header>
+
+    <section class="recording text-bg-dark p-4 rounded shadow-lg w-100" style="max-width: 600px;">
+        <div id="message-container" class="position-fixed top-0 start-0 p-3" style="z-index: 1050;"></div>
+
+        <div class="visualizer-wrapper text-center mb-3">
+            <canvas class="audio-visualizer border rounded" style="width: 100%; height: 150px;"></canvas>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="timer d-flex align-items-center">
+                <span id="timer-icon" class="icon me-2"><i class="fa-regular fa-circle-dot"></i></span>
+                <span id="time" class="fs-5 text-white-50">00:00</span>
+            </div>
+
+            <div class="controls">
+                <button id="start-recording" class="btn btn-outline-primary start-recording me-2">Start</button>
+                <button id="stop-recording" class="btn btn-outline-primary stop-recording">Stop</button>
+            </div>
+        </div>
+    </section>
+</div>
+
+{% csrf_token %}
+
+<script src="{% static 'js/voice.js' %}" defer></script>
+
+<script>
+    {% comment %} const voiceApiEndpoint = "{% url 'shop:voice' %}"; {% endcomment %}
+    const voiceApiEndpoint = "{% url 'shop:voice-text' %}";
+</script>
+
+{% endblock content %}

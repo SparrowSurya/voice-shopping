@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% load filters %}
+
+{% block title %}
+Shopping List
+{% endblock title %}
+
+{% block head %}
+<style>
+    .item-link a {
+        display: block;
+        width: 100%;
+        height: 100%;
+        color: white; /* White text color */
+        text-decoration: none; /* No underline */
+    }
+
+    .item-link {
+        transition: border 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid #ccc; /* Default light grey border for each item */
+        border-radius: 4px;
+    }
+
+    .item-link:hover {
+        border-color: var(--bs-primary); /* Use Bootstrap's primary color for the border */
+        box-shadow: none; /* No shadow effect to avoid layout shifts */
+    }
+
+    .item-link a:hover {
+        color: inherit; /* Maintain white text color on hover */
+    }
+
+    .item-link .card-body {
+        padding: 1rem;
+    }
+
+    .badge-purchased {
+        background-color: #007bff; /* Bootstrap's primary color for purchased items */
+        color: white;
+    }
+</style>
+{% endblock head %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1 class="h3">{{ shoplist.name|capfirst }}</h1>
+        <div>
+            {% if not shoplist.done and shopitems|length > 0 %}
+            <a href="{% url 'shop:checklist' shoplist.id %}" class="btn btn-secondary btn-sm">Go shopping</a>
+            {% endif %}
+            <a href="{% url 'shop:delete' shoplist.id %}" class="btn btn-danger btn-sm">Delete List</a>
+            {% if not shoplist.done %}
+            <a href="{% url 'shop:add-item' shoplist.id %}" class="btn btn-primary btn-sm">Add Item</a>
+            {% endif %}
+        </div>
+    </div>
+
+    {% if shopitems %}
+        <ul class="list-unstyled">
+            {% for shopitem in shopitems %}
+                <li class="card mb-2 item-link">
+                    {% if not shoplist.done %}
+                        <a href="{% url 'shop:detail-item' shopitem.shoplist.id shopitem.id %}" class="text-decoration-none">
+                    {% endif %}
+                    <div class="card-body d-flex justify-content-between align-items-center">
+                        <span>
+                            <strong>{{ shopitem.name|capfirst }}</strong> &nbsp;
+                            <em>{{ shopitem.quantity|try_int }} {{ shopitem.unit }}</em>
+                        </span>
+                        {% if shopitem.purchased %}
+                            <span class="badge badge-purchased">Purchased</span>
+                        {% endif %}
+                    </div>
+                    {% if not shoplist.done %}
+                        </a>
+                    {% endif %}
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No items in this list.</p>
+    {% endif %}
+</div>
+
+{% if messages %}
+    <div id="error-messages" class="position-fixed top-0 end-0 m-3" style="z-index: 1050;">
+        {% for message in messages %}
+            <div class="alert {% if message.tags == 'error' %}alert-danger{% else %}alert-success{% endif %} alert-dismissible fade show" role="alert">
+                {{ message }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+        {% endfor %}
+    </div>
+{% endif %}
+{% endblock content %}
