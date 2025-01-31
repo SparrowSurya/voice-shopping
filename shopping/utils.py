@@ -66,7 +66,7 @@ your output must be a kind of JSON string output. Make sure that you follow the 
             "unit": "measurement unit for the item"
         }
     ],
-    "suggestions": "a simple suggestion string suggesting the relevant items you can add. this should be provided when there are multiple items."
+    "suggestions": "a simple suggestion string suggesting the relevant items you can add."
 }
 ```
 
