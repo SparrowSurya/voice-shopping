@@ -1,0 +1,1982 @@
+[
+	{
+		"model": "shopping.item",
+		"pk": 1,
+		"fields": {
+			"name": "apples",
+			"measurement": 1,
+			"category": 1,
+			"quantity": 25
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 2,
+		"fields": {
+			"name": "mangoes",
+			"measurement": 1,
+			"category": 1,
+			"quantity": 37
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 3,
+		"fields": {
+			"name": "carrots",
+			"measurement": 1,
+			"category": 2,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 4,
+		"fields": {
+			"name": "spinach",
+			"measurement": 16,
+			"category": 2,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 5,
+		"fields": {
+			"name": "milk",
+			"measurement": 5,
+			"category": 3,
+			"quantity": 22
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 6,
+		"fields": {
+			"name": "cheese",
+			"measurement": 8,
+			"category": 3,
+			"quantity": 35
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 7,
+		"fields": {
+			"name": "chicken",
+			"measurement": 1,
+			"category": 4,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 8,
+		"fields": {
+			"name": "beef",
+			"measurement": 1,
+			"category": 4,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 9,
+		"fields": {
+			"name": "salmon",
+			"measurement": 1,
+			"category": 5,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 10,
+		"fields": {
+			"name": "shrimp",
+			"measurement": 1,
+			"category": 5,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 11,
+		"fields": {
+			"name": "bread",
+			"measurement": 15,
+			"category": 6,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 12,
+		"fields": {
+			"name": "croissant",
+			"measurement": 7,
+			"category": 6,
+			"quantity": 39
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 13,
+		"fields": {
+			"name": "frozen pizza",
+			"measurement": 7,
+			"category": 7,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 14,
+		"fields": {
+			"name": "ice cream",
+			"measurement": 5,
+			"category": 7,
+			"quantity": 33
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 15,
+		"fields": {
+			"name": "canned beans",
+			"measurement": 10,
+			"category": 8,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 16,
+		"fields": {
+			"name": "tomato sauce",
+			"measurement": 17,
+			"category": 8,
+			"quantity": 38
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 17,
+		"fields": {
+			"name": "rice",
+			"measurement": 1,
+			"category": 9,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 18,
+		"fields": {
+			"name": "spaghetti",
+			"measurement": 8,
+			"category": 9,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 19,
+		"fields": {
+			"name": "cereal",
+			"measurement": 11,
+			"category": 10,
+			"quantity": 34
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 20,
+		"fields": {
+			"name": "oatmeal",
+			"measurement": 8,
+			"category": 10,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 21,
+		"fields": {
+			"name": "ketchup",
+			"measurement": 9,
+			"category": 11,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 22,
+		"fields": {
+			"name": "mustard",
+			"measurement": 9,
+			"category": 11,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 23,
+		"fields": {
+			"name": "olive oil",
+			"measurement": 9,
+			"category": 12,
+			"quantity": 37
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 24,
+		"fields": {
+			"name": "vegetable oil",
+			"measurement": 9,
+			"category": 12,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 25,
+		"fields": {
+			"name": "black pepper",
+			"measurement": 17,
+			"category": 13,
+			"quantity": 25
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 26,
+		"fields": {
+			"name": "cinnamon",
+			"measurement": 17,
+			"category": 13,
+			"quantity": 39
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 27,
+		"fields": {
+			"name": "potato chips",
+			"measurement": 8,
+			"category": 14,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 28,
+		"fields": {
+			"name": "pretzels",
+			"measurement": 8,
+			"category": 14,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 29,
+		"fields": {
+			"name": "chocolate bar",
+			"measurement": 7,
+			"category": 15,
+			"quantity": 35
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 30,
+		"fields": {
+			"name": "gummy bears",
+			"measurement": 8,
+			"category": 15,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 31,
+		"fields": {
+			"name": "soda",
+			"measurement": 9,
+			"category": 16,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 32,
+		"fields": {
+			"name": "lemonade",
+			"measurement": 9,
+			"category": 16,
+			"quantity": 50
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 33,
+		"fields": {
+			"name": "ground coffee",
+			"measurement": 8,
+			"category": 17,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 34,
+		"fields": {
+			"name": "green tea",
+			"measurement": 8,
+			"category": 17,
+			"quantity": 43
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 35,
+		"fields": {
+			"name": "red wine",
+			"measurement": 9,
+			"category": 18,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 36,
+		"fields": {
+			"name": "beer",
+			"measurement": 9,
+			"category": 18,
+			"quantity": 46
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 37,
+		"fields": {
+			"name": "sparkling water",
+			"measurement": 5,
+			"category": 19,
+			"quantity": 34
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 38,
+		"fields": {
+			"name": "still water",
+			"measurement": 5,
+			"category": 19,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 39,
+		"fields": {
+			"name": "orange juice",
+			"measurement": 9,
+			"category": 20,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 40,
+		"fields": {
+			"name": "strawberry smoothie",
+			"measurement": 9,
+			"category": 20,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 41,
+		"fields": {
+			"name": "baby formula",
+			"measurement": 10,
+			"category": 21,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 42,
+		"fields": {
+			"name": "diapers",
+			"measurement": 8,
+			"category": 21,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 43,
+		"fields": {
+			"name": "dog food",
+			"measurement": 7,
+			"category": 22,
+			"quantity": 35
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 44,
+		"fields": {
+			"name": "cat litter",
+			"measurement": 7,
+			"category": 22,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 45,
+		"fields": {
+			"name": "all-purpose cleaner",
+			"measurement": 9,
+			"category": 23,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 46,
+		"fields": {
+			"name": "glass cleaner",
+			"measurement": 9,
+			"category": 23,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 47,
+		"fields": {
+			"name": "laundry detergent",
+			"measurement": 9,
+			"category": 24,
+			"quantity": 33
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 48,
+		"fields": {
+			"name": "fabric softener",
+			"measurement": 9,
+			"category": 24,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 49,
+		"fields": {
+			"name": "toilet paper",
+			"measurement": 14,
+			"category": 25,
+			"quantity": 37
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 50,
+		"fields": {
+			"name": "paper towels",
+			"measurement": 8,
+			"category": 25,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 51,
+		"fields": {
+			"name": "shampoo",
+			"measurement": 9,
+			"category": 26,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 52,
+		"fields": {
+			"name": "body wash",
+			"measurement": 9,
+			"category": 26,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 53,
+		"fields": {
+			"name": "moisturizer",
+			"measurement": 17,
+			"category": 27,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 54,
+		"fields": {
+			"name": "sunscreen",
+			"measurement": 9,
+			"category": 27,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 55,
+		"fields": {
+			"name": "conditioner",
+			"measurement": 9,
+			"category": 28,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 56,
+		"fields": {
+			"name": "hair gel",
+			"measurement": 7,
+			"category": 28,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 57,
+		"fields": {
+			"name": "toothpaste",
+			"measurement": 7,
+			"category": 29,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 58,
+		"fields": {
+			"name": "mouthwash",
+			"measurement": 9,
+			"category": 29,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 59,
+		"fields": {
+			"name": "razor",
+			"measurement": 7,
+			"category": 30,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 60,
+		"fields": {
+			"name": "aftershave",
+			"measurement": 9,
+			"category": 30,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 61,
+		"fields": {
+			"name": "sanitary pads",
+			"measurement": 8,
+			"category": 31,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 62,
+		"fields": {
+			"name": "tampons",
+			"measurement": 8,
+			"category": 31,
+			"quantity": 43
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 63,
+		"fields": {
+			"name": "multivitamins",
+			"measurement": 9,
+			"category": 32,
+			"quantity": 35
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 64,
+		"fields": {
+			"name": "protein powder",
+			"measurement": 8,
+			"category": 32,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 65,
+		"fields": {
+			"name": "pain reliever",
+			"measurement": 11,
+			"category": 33,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 66,
+		"fields": {
+			"name": "cold medicine",
+			"measurement": 11,
+			"category": 33,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 67,
+		"fields": {
+			"name": "band-aids",
+			"measurement": 8,
+			"category": 34,
+			"quantity": 25
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 68,
+		"fields": {
+			"name": "antiseptic cream",
+			"measurement": 7,
+			"category": 34,
+			"quantity": 38
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 69,
+		"fields": {
+			"name": "cutlery set",
+			"measurement": 12,
+			"category": 35,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 70,
+		"fields": {
+			"name": "knife",
+			"measurement": 7,
+			"category": 35,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 71,
+		"fields": {
+			"name": "frying pan",
+			"measurement": 7,
+			"category": 36,
+			"quantity": 34
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 72,
+		"fields": {
+			"name": "baking tray",
+			"measurement": 7,
+			"category": 36,
+			"quantity": 49
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 73,
+		"fields": {
+			"name": "dinner plate",
+			"measurement": 7,
+			"category": 37,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 74,
+		"fields": {
+			"name": "glassware",
+			"measurement": 12,
+			"category": 37,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 75,
+		"fields": {
+			"name": "plastic containers",
+			"measurement": 12,
+			"category": 38,
+			"quantity": 33
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 76,
+		"fields": {
+			"name": "ziplock bags",
+			"measurement": 8,
+			"category": 38,
+			"quantity": 46
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 77,
+		"fields": {
+			"name": "picture frame",
+			"measurement": 7,
+			"category": 39,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 78,
+		"fields": {
+			"name": "vase",
+			"measurement": 7,
+			"category": 39,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 79,
+		"fields": {
+			"name": "table lamp",
+			"measurement": 7,
+			"category": 40,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 80,
+		"fields": {
+			"name": "ceiling light",
+			"measurement": 7,
+			"category": 40,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 81,
+		"fields": {
+			"name": "chair",
+			"measurement": 7,
+			"category": 41,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 82,
+		"fields": {
+			"name": "table",
+			"measurement": 7,
+			"category": 41,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 83,
+		"fields": {
+			"name": "sheet set",
+			"measurement": 12,
+			"category": 42,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 84,
+		"fields": {
+			"name": "pillow",
+			"measurement": 7,
+			"category": 42,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 85,
+		"fields": {
+			"name": "towel",
+			"measurement": 7,
+			"category": 43,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 86,
+		"fields": {
+			"name": "shower curtain",
+			"measurement": 7,
+			"category": 43,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 87,
+		"fields": {
+			"name": "screwdriver",
+			"measurement": 7,
+			"category": 44,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 88,
+		"fields": {
+			"name": "hammer",
+			"measurement": 7,
+			"category": 44,
+			"quantity": 39
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 89,
+		"fields": {
+			"name": "garden hose",
+			"measurement": 18,
+			"category": 45,
+			"quantity": 35
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 90,
+		"fields": {
+			"name": "gloves",
+			"measurement": 13,
+			"category": 45,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 91,
+		"fields": {
+			"name": "patio chair",
+			"measurement": 7,
+			"category": 46,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 92,
+		"fields": {
+			"name": "umbrella",
+			"measurement": 7,
+			"category": 46,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 93,
+		"fields": {
+			"name": "car mats",
+			"measurement": 12,
+			"category": 47,
+			"quantity": 33
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 94,
+		"fields": {
+			"name": "air freshener",
+			"measurement": 9,
+			"category": 47,
+			"quantity": 46
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 95,
+		"fields": {
+			"name": "headphones",
+			"measurement": 7,
+			"category": 48,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 96,
+		"fields": {
+			"name": "portable speaker",
+			"measurement": 7,
+			"category": 48,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 97,
+		"fields": {
+			"name": "smartphone",
+			"measurement": 7,
+			"category": 49,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 98,
+		"fields": {
+			"name": "tablet",
+			"measurement": 7,
+			"category": 49,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 99,
+		"fields": {
+			"name": "laptop",
+			"measurement": 7,
+			"category": 50,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 100,
+		"fields": {
+			"name": "desktop computer",
+			"measurement": 7,
+			"category": 50,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 101,
+		"fields": {
+			"name": "bluetooth earbuds",
+			"measurement": 7,
+			"category": 51,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 102,
+		"fields": {
+			"name": "over-ear headphones",
+			"measurement": 7,
+			"category": 51,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 103,
+		"fields": {
+			"name": "led tv",
+			"measurement": 7,
+			"category": 52,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 104,
+		"fields": {
+			"name": "streaming device",
+			"measurement": 7,
+			"category": 52,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 105,
+		"fields": {
+			"name": "digital camera",
+			"measurement": 7,
+			"category": 53,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 106,
+		"fields": {
+			"name": "tripod",
+			"measurement": 7,
+			"category": 53,
+			"quantity": 43
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 107,
+		"fields": {
+			"name": "printer paper",
+			"measurement": 8,
+			"category": 54,
+			"quantity": 34
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 108,
+		"fields": {
+			"name": "stapler",
+			"measurement": 7,
+			"category": 54,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 109,
+		"fields": {
+			"name": "notebooks",
+			"measurement": 12,
+			"category": 55,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 110,
+		"fields": {
+			"name": "pens",
+			"measurement": 12,
+			"category": 55,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 111,
+		"fields": {
+			"name": "textbooks",
+			"measurement": 12,
+			"category": 56,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 112,
+		"fields": {
+			"name": "calculator",
+			"measurement": 7,
+			"category": 56,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 113,
+		"fields": {
+			"name": "paint set",
+			"measurement": 12,
+			"category": 57,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 114,
+		"fields": {
+			"name": "canvas",
+			"measurement": 7,
+			"category": 57,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 115,
+		"fields": {
+			"name": "novel",
+			"measurement": 7,
+			"category": 58,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 116,
+		"fields": {
+			"name": "magazine",
+			"measurement": 7,
+			"category": 58,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 117,
+		"fields": {
+			"name": "guitar",
+			"measurement": 7,
+			"category": 59,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 118,
+		"fields": {
+			"name": "keyboard",
+			"measurement": 7,
+			"category": 59,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 119,
+		"fields": {
+			"name": "football",
+			"measurement": 7,
+			"category": 60,
+			"quantity": 33
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 120,
+		"fields": {
+			"name": "basketball",
+			"measurement": 7,
+			"category": 60,
+			"quantity": 46
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 121,
+		"fields": {
+			"name": "dumbbells",
+			"measurement": 12,
+			"category": 61,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 122,
+		"fields": {
+			"name": "yoga mat",
+			"measurement": 7,
+			"category": 61,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 123,
+		"fields": {
+			"name": "tent",
+			"measurement": 7,
+			"category": 62,
+			"quantity": 35
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 124,
+		"fields": {
+			"name": "sleeping bag",
+			"measurement": 7,
+			"category": 62,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 125,
+		"fields": {
+			"name": "travel pillow",
+			"measurement": 7,
+			"category": 63,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 126,
+		"fields": {
+			"name": "adapter",
+			"measurement": 7,
+			"category": 63,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 127,
+		"fields": {
+			"name": "suitcase",
+			"measurement": 7,
+			"category": 64,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 128,
+		"fields": {
+			"name": "backpack",
+			"measurement": 7,
+			"category": 64,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 129,
+		"fields": {
+			"name": "t-shirt",
+			"measurement": 7,
+			"category": 65,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 130,
+		"fields": {
+			"name": "jeans",
+			"measurement": 7,
+			"category": 65,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 131,
+		"fields": {
+			"name": "dress",
+			"measurement": 7,
+			"category": 66,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 132,
+		"fields": {
+			"name": "blouse",
+			"measurement": 7,
+			"category": 66,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 133,
+		"fields": {
+			"name": "kids t-shirt",
+			"measurement": 7,
+			"category": 67,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 134,
+		"fields": {
+			"name": "shorts",
+			"measurement": 7,
+			"category": 67,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 135,
+		"fields": {
+			"name": "sneakers",
+			"measurement": 13,
+			"category": 68,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 136,
+		"fields": {
+			"name": "boots",
+			"measurement": 13,
+			"category": 68,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 137,
+		"fields": {
+			"name": "flats",
+			"measurement": 13,
+			"category": 69,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 138,
+		"fields": {
+			"name": "heels",
+			"measurement": 13,
+			"category": 69,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 139,
+		"fields": {
+			"name": "sandals",
+			"measurement": 13,
+			"category": 70,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 140,
+		"fields": {
+			"name": "sports shoes",
+			"measurement": 13,
+			"category": 70,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 141,
+		"fields": {
+			"name": "wallet",
+			"measurement": 7,
+			"category": 71,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 142,
+		"fields": {
+			"name": "belt",
+			"measurement": 7,
+			"category": 71,
+			"quantity": 39
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 143,
+		"fields": {
+			"name": "necklace",
+			"measurement": 7,
+			"category": 72,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 144,
+		"fields": {
+			"name": "earrings",
+			"measurement": 7,
+			"category": 72,
+			"quantity": 43
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 145,
+		"fields": {
+			"name": "analog watch",
+			"measurement": 7,
+			"category": 73,
+			"quantity": 34
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 146,
+		"fields": {
+			"name": "digital watch",
+			"measurement": 7,
+			"category": 73,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 147,
+		"fields": {
+			"name": "sunglasses",
+			"measurement": 13,
+			"category": 74,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 148,
+		"fields": {
+			"name": "reading glasses",
+			"measurement": 13,
+			"category": 74,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 149,
+		"fields": {
+			"name": "cap",
+			"measurement": 7,
+			"category": 75,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 150,
+		"fields": {
+			"name": "beanie",
+			"measurement": 7,
+			"category": 75,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 151,
+		"fields": {
+			"name": "lip balm",
+			"measurement": 7,
+			"category": 76,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 152,
+		"fields": {
+			"name": "face wash",
+			"measurement": 7,
+			"category": 76,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 153,
+		"fields": {
+			"name": "foundation",
+			"measurement": 12,
+			"category": 77,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 154,
+		"fields": {
+			"name": "mascara",
+			"measurement": 12,
+			"category": 77,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 155,
+		"fields": {
+			"name": "perfume",
+			"measurement": 9,
+			"category": 78,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 156,
+		"fields": {
+			"name": "cologne",
+			"measurement": 9,
+			"category": 78,
+			"quantity": 39
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 157,
+		"fields": {
+			"name": "reusable bag",
+			"measurement": 7,
+			"category": 79,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 158,
+		"fields": {
+			"name": "bamboo toothbrush",
+			"measurement": 7,
+			"category": 79,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 159,
+		"fields": {
+			"name": "organic apple",
+			"measurement": 7,
+			"category": 80,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 160,
+		"fields": {
+			"name": "organic carrot",
+			"measurement": 7,
+			"category": 80,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 161,
+		"fields": {
+			"name": "artisan cheese",
+			"measurement": 7,
+			"category": 81,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 162,
+		"fields": {
+			"name": "truffle oil",
+			"measurement": 9,
+			"category": 81,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 163,
+		"fields": {
+			"name": "sushi rice",
+			"measurement": 8,
+			"category": 82,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 164,
+		"fields": {
+			"name": "tortilla",
+			"measurement": 8,
+			"category": 82,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 165,
+		"fields": {
+			"name": "microwave dinner",
+			"measurement": 11,
+			"category": 83,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 166,
+		"fields": {
+			"name": "instant noodles",
+			"measurement": 11,
+			"category": 83,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 167,
+		"fields": {
+			"name": "ice cream",
+			"measurement": 7,
+			"category": 84,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 168,
+		"fields": {
+			"name": "cake slice",
+			"measurement": 7,
+			"category": 84,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 169,
+		"fields": {
+			"name": "almonds",
+			"measurement": 8,
+			"category": 85,
+			"quantity": 33
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 170,
+		"fields": {
+			"name": "raisins",
+			"measurement": 8,
+			"category": 85,
+			"quantity": 46
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 171,
+		"fields": {
+			"name": "protein shake",
+			"measurement": 9,
+			"category": 86,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 172,
+		"fields": {
+			"name": "energy drink",
+			"measurement": 9,
+			"category": 86,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 173,
+		"fields": {
+			"name": "microwave",
+			"measurement": 7,
+			"category": 87,
+			"quantity": 35
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 174,
+		"fields": {
+			"name": "toaster",
+			"measurement": 7,
+			"category": 87,
+			"quantity": 48
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 175,
+		"fields": {
+			"name": "aa batteries",
+			"measurement": 8,
+			"category": 88,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 176,
+		"fields": {
+			"name": "power bank",
+			"measurement": 7,
+			"category": 88,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 177,
+		"fields": {
+			"name": "smart light",
+			"measurement": 7,
+			"category": 89,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 178,
+		"fields": {
+			"name": "security camera",
+			"measurement": 7,
+			"category": 89,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 179,
+		"fields": {
+			"name": "stroller",
+			"measurement": 7,
+			"category": 90,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 180,
+		"fields": {
+			"name": "baby carrier",
+			"measurement": 7,
+			"category": 90,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 181,
+		"fields": {
+			"name": "action figure",
+			"measurement": 7,
+			"category": 91,
+			"quantity": 26
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 182,
+		"fields": {
+			"name": "puzzle",
+			"measurement": 7,
+			"category": 91,
+			"quantity": 39
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 183,
+		"fields": {
+			"name": "water gun",
+			"measurement": 7,
+			"category": 92,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 184,
+		"fields": {
+			"name": "frisbee",
+			"measurement": 7,
+			"category": 92,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 185,
+		"fields": {
+			"name": "christmas tree",
+			"measurement": 7,
+			"category": 93,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 186,
+		"fields": {
+			"name": "halloween costume",
+			"measurement": 7,
+			"category": 93,
+			"quantity": 41
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 187,
+		"fields": {
+			"name": "party hat",
+			"measurement": 7,
+			"category": 94,
+			"quantity": 30
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 188,
+		"fields": {
+			"name": "balloons",
+			"measurement": 7,
+			"category": 94,
+			"quantity": 45
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 189,
+		"fields": {
+			"name": "gift card",
+			"measurement": 7,
+			"category": 95,
+			"quantity": 32
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 190,
+		"fields": {
+			"name": "mug",
+			"measurement": 7,
+			"category": 95,
+			"quantity": 47
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 191,
+		"fields": {
+			"name": "scented candle",
+			"measurement": 7,
+			"category": 96,
+			"quantity": 31
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 192,
+		"fields": {
+			"name": "incense",
+			"measurement": 7,
+			"category": 96,
+			"quantity": 44
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 193,
+		"fields": {
+			"name": "car wax",
+			"measurement": 12,
+			"category": 97,
+			"quantity": 27
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 194,
+		"fields": {
+			"name": "windshield cleaner",
+			"measurement": 12,
+			"category": 97,
+			"quantity": 40
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 195,
+		"fields": {
+			"name": "craft kit",
+			"measurement": 12,
+			"category": 98,
+			"quantity": 29
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 196,
+		"fields": {
+			"name": "glue gun",
+			"measurement": 7,
+			"category": 98,
+			"quantity": 42
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 197,
+		"fields": {
+			"name": "misc item a",
+			"measurement": 7,
+			"category": 99,
+			"quantity": 28
+		}
+	},
+	{
+		"model": "shopping.item",
+		"pk": 198,
+		"fields": {
+			"name": "misc item b",
+			"measurement": 7,
+			"category": 99,
+			"quantity": 41
+		}
+	}
+]

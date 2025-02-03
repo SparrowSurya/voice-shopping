@@ -1,0 +1,142 @@
+[
+    {
+      "model": "shopping.measurement",
+      "pk": 1,
+      "fields": {
+        "name": "kg"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 2,
+      "fields": {
+        "name": "g"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 3,
+      "fields": {
+        "name": "lbs"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 4,
+      "fields": {
+        "name": "oz"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 5,
+      "fields": {
+        "name": "ltr"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 6,
+      "fields": {
+        "name": "ml"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 7,
+      "fields": {
+        "name": "pcs"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 8,
+      "fields": {
+        "name": "pack"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 9,
+      "fields": {
+        "name": "bottle"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 10,
+      "fields": {
+        "name": "can"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 11,
+      "fields": {
+        "name": "box"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 12,
+      "fields": {
+        "name": "set"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 13,
+      "fields": {
+        "name": "pair"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 14,
+      "fields": {
+        "name": "roll"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 15,
+      "fields": {
+        "name": "loaf"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 16,
+      "fields": {
+        "name": "bunch"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 17,
+      "fields": {
+        "name": "jar"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 18,
+      "fields": {
+        "name": "m"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 19,
+      "fields": {
+        "name": "cm"
+      }
+    },
+    {
+      "model": "shopping.measurement",
+      "pk": 20,
+      "fields": {
+        "name": "inch"
+      }
+    }
+  ]

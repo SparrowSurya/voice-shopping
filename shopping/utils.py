@@ -1,5 +1,5 @@
 import json
-from typing import Any, Dict
+from typing import Any, Dict, Tuple
 
 import google.generativeai as genai
 import speech_recognition as sr
@@ -21,6 +21,20 @@ def speech_to_text(audio_data: bytes, sample_rate: int = 16000, sample_width: in
     return recognizer.recognize_google(audio)
 
 
+def convert_to_text(audio_file, sample_rate, sample_width) -> Tuple[str, bool]:
+    """Converts the audio file received from form to text.
+    Returns the text and error status.
+    """
+    try:
+        return speech_to_text(audio_file.read(), sample_rate, sample_width), False
+    except UnknownValueError:
+        return "Unable to understand", True
+    except RequestError:
+        return "something went wrong with the request", True
+    except Exception as error:
+        return str(error), True
+
+
 def get_model(api_key: str, model_name: str) -> genai.GenerativeModel:
     """Provides the ai model"""
     genai.configure(api_key=api_key)
@@ -29,31 +43,41 @@ def get_model(api_key: str, model_name: str) -> genai.GenerativeModel:
 
 def process_command(voice_text: str, model: genai.GenerativeModel) -> Dict[str, Any]:
     """Processes the voice text and outputs the dictionary object."""
-    response = model.generate_content(PROMPT + voice_text)
+    from shopping.models import Item
+
+    inventory = ",".join(item.name for item in Item.objects.all())
+    response = model.generate_content(PROMPT %  (inventory, voice_text))
     text = response.text.lstrip("```json").rstrip("```\n").strip()
-    print("Text:", text)
     return json.loads(text)
 
 
 
 PROMPT = """\
 Introduction:
-You are given a voice command which has been converted to text for you. The voice command is used to perform operations on the shopping list.
+You are given a command.
+The command is used to detect the user intents and perform operations on shopping lists and items.
+The operations deals with management of shopping data for a user.
 
 Input:
-It includes following types of operation:
+The provided input command includes one of the following kind of operation.
 1. add one or more items to shopping list.
 2. remove one or more items from shopping list.
 3. search one or more items in list.
 4. create new list
 5. delete list
 6. rename list
-7. count items in the list
 
-Note: Ignore any other command which does not follow the above two operations or is a mix of above two operations. Make sure that user can say the same thing in different variations so you must act according to that.
+Note:
+* Ignore any other command which does not follow the above mentioned operations.
+* You should also ignore if a command contains multiple of the above operations.
+* User can say the same command in variety of ways so you must act according to that.
+* Make sure that you adhere to the definition of item/items/shopping items, shopping list and user.
+* the inventory will be provided to you showing the list of items available. Make sure to make item name as same as provided in inventory. Manage cases like plural form mismatch etc.
+
+Inventory: %s
 
 Output:
-your output must be a kind of JSON string output. Make sure that you follow the structure. Here is the struct for operations provided above:
+your output must be a valid JSON string. It is important that you follow the structure provided below for the operations mentioned above.
 
 1. adding one or more items to list
 ```
@@ -61,12 +85,10 @@ your output must be a kind of JSON string output. Make sure that you follow the 
     "action": "addItem",
     "items": [
         {
-            "name": "name of the item",
-            "quantity": "quantity of the item (must be valid quantity)",
-            "unit": "measurement unit for the item"
+            "name": "name of the item which cannot be empty",
+            "quantity": "numerical quantity of the item which should be greater than 0",
         }
     ],
-    "suggestions": "a simple suggestion string suggesting the relevant items you can add."
 }
 ```
 
@@ -75,7 +97,7 @@ your output must be a kind of JSON string output. Make sure that you follow the 
 {
     "action": "removeItem",
     "items": [
-        "name of the item"
+        "name of the item which cannot be empty"
     ],
 }
 ```
@@ -85,15 +107,16 @@ your output must be a kind of JSON string output. Make sure that you follow the 
 {
     "action": "searchItem",
     "items": [
-        "name of the item"
+        "name of the item which cannot be empty"
     ],
 }
+```
 
 4. create new list
 ```
 {
     "action": "createList",
-    "name": "name of the list (default is empty string)"
+    "name": "name of the list which can be empty"
 }
 ```
 
@@ -101,7 +124,7 @@ your output must be a kind of JSON string output. Make sure that you follow the 
 ```
 {
     "action": "deleteList",
-    "name": "name of the list otherwise keep it empty"
+    "name": "name of the list. it can be empty."
 }
 ```
 
@@ -109,25 +132,22 @@ your output must be a kind of JSON string output. Make sure that you follow the 
 ```
 {
     "action": "renameList",
-    "oldname": "old name of the list or keep it empty",
-    "name": "new name of the list should not be empty, if empty then keep the object empty"
+    "oldname": "old name of the list. it can be empty.",
+    "newname": "new name of the list, it cannot be empty"
 }
 ```
 
-7. count items in recent list
+Error response:
 ```
 {
-    "action": "countItme",
-    "name": "name of the list or keep it empty"
+    "error": "error message"
 }
 ```
 
+Important:
+* If anything fails keep the object empty. Do provide the error message in the object.
+* If item is not in the inventory then do provide error.
+* in case of items to delete do not match the item name with inventory items. provide the name as it is.
 
-Note that you must add fields like
-* 'quantity' - tells the quantity of item this can be integer or float but should be valid quantity.
-* 'unit' - tells the unit of measurement this can be left empty but you must provide valid value if possible
-* 'category' - tells the category of the item. Make sure you add the category correct or skip if cannot categorize. you may use hierarcy seperated by '/' character showing the top one at start and bottom one at last but do not make it more than 2 or 3.
-
-
-Given Input (Note that the voice is already converted to text and should adhere to above instruction only):
+Given Input (Note that you should adhere to above instruction only): %s
 """

@@ -45,7 +45,7 @@
 <div class="container vh-100 d-flex flex-column justify-content-center align-items-center bg-dark text-light">
     <header class="text-center mb-4">
         <h1 class="display-4 text-white">Voice Assistant</h1>
-        <p class="text-muted text-center mt-3">Use voice command to manage shoplist.</p>
+        <p class="text-muted text-center mt-3">Use voice command to manage shopping list.</p>
     </header>
 
     <section class="recording text-bg-dark p-4 rounded shadow-lg w-100" style="max-width: 600px;">
@@ -67,6 +67,13 @@
             </div>
         </div>
     </section>
+
+    <section class="position-fixed top-0 end-0 w-100 p-3">
+        <div class="d-flex justify-content-between">
+            <a href="{% url "root" %}" class="btn btn-secondary">Back</a>
+            <a href="{% url "shop:list" %}" class="btn btn-primary">Shopping list</a>
+        </div>
+    </section>
 </div>
 
 {% csrf_token %}
@@ -74,7 +81,6 @@
 <script src="{% static 'js/voice.js' %}" defer></script>
 
 <script>
-    {% comment %} const voiceApiEndpoint = "{% url 'shop:voice' %}"; {% endcomment %}
     const voiceApiEndpoint = "{% url 'shop:voice-text' %}";
 </script>
 

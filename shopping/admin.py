@@ -1,6 +1,10 @@
 from django.contrib import admin
 
-from .models import Shoplist, ShopItem
+from . import models
 
-admin.site.register(Shoplist)
-admin.site.register(ShopItem)
+
+admin.site.register(models.Category)
+admin.site.register(models.Measurement)
+admin.site.register(models.Item)
+admin.site.register(models.Shoplist)
+admin.site.register(models.ShopItem)

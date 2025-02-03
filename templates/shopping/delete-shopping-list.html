@@ -14,7 +14,7 @@
                 <p>Do you want to delete the shopping list <strong>{{ shoplist.name }}</strong>?</p>
 
                 <div class="d-flex justify-content-between">
-                    <a href="{% url 'shop:list' %}" class="btn btn-secondary btn-sm">Cancel</a>
+                    <button type="button" class="btn btn-secondary" onclick="window.history.back()">Cancel</button>
                     <button type="submit" class="btn btn-danger btn-sm">Delete</button>
                 </div>
             </form>

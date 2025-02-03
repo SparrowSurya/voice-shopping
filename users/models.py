@@ -1,6 +1,7 @@
 from django.db import models
 from django.contrib.auth.models import AbstractBaseUser, PermissionsMixin, UserManager
 from django.contrib.auth.validators import UnicodeUsernameValidator
+from django.core.validators import MaxLengthValidator, EmailValidator
 from django.utils.translation import gettext_lazy as _
 from django.utils import timezone
 from django.core.mail import send_mail
@@ -17,12 +18,18 @@ class User(AbstractBaseUser, PermissionsMixin):
         help_text=_(
             "Required. 150 characters or fewer. Letters, digits and @/./+/-/_ only."
         ),
-        validators=[username_validator],
+        validators=[username_validator, MaxLengthValidator(150)],
         error_messages={
             "unique": _("A user with that username already exists."),
         },
     )
-    email = models.EmailField(_("email address"), unique=True, blank=True)
+    email = models.EmailField(
+        _("email address"),
+        unique=True,
+        blank=False,
+        null=False,
+        validators=[EmailValidator(), MaxLengthValidator(255)],
+    )
     is_staff = models.BooleanField(
         _("staff status"),
         default=False,
@@ -41,10 +48,11 @@ class User(AbstractBaseUser, PermissionsMixin):
     objects = UserManager()
 
     EMAIL_FIELD = "email"
-    USERNAME_FIELD = "email"
+    USERNAME_FIELD = "email" # use email as login
     REQUIRED_FIELDS = ["username"]
 
     class Meta:
+        db_table = "users"
         verbose_name = _("user")
         verbose_name_plural = _("users")
         abstract = False

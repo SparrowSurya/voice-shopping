@@ -1,0 +1,695 @@
+[
+    {
+        "model": "shopping.category",
+        "pk": 1,
+        "fields": {
+            "name": "fruits"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 2,
+        "fields": {
+            "name": "vegetables"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 3,
+        "fields": {
+            "name": "dairy"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 4,
+        "fields": {
+            "name": "meat"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 5,
+        "fields": {
+            "name": "seafood"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 6,
+        "fields": {
+            "name": "bakery"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 7,
+        "fields": {
+            "name": "frozen foods"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 8,
+        "fields": {
+            "name": "canned & jarred goods"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 9,
+        "fields": {
+            "name": "grains & pasta"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 10,
+        "fields": {
+            "name": "breakfast items"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 11,
+        "fields": {
+            "name": "condiments"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 12,
+        "fields": {
+            "name": "cooking oils"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 13,
+        "fields": {
+            "name": "spices & seasonings"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 14,
+        "fields": {
+            "name": "snacks"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 15,
+        "fields": {
+            "name": "sweets & confectionery"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 16,
+        "fields": {
+            "name": "beverages"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 17,
+        "fields": {
+            "name": "coffee & tea"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 18,
+        "fields": {
+            "name": "alcoholic beverages"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 19,
+        "fields": {
+            "name": "bottled water"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 20,
+        "fields": {
+            "name": "juices & smoothies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 21,
+        "fields": {
+            "name": "baby essentials"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 22,
+        "fields": {
+            "name": "pet supplies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 23,
+        "fields": {
+            "name": "cleaning supplies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 24,
+        "fields": {
+            "name": "laundry products"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 25,
+        "fields": {
+            "name": "paper goods"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 26,
+        "fields": {
+            "name": "personal care"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 27,
+        "fields": {
+            "name": "skincare"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 28,
+        "fields": {
+            "name": "haircare"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 29,
+        "fields": {
+            "name": "oral hygiene"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 30,
+        "fields": {
+            "name": "grooming products"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 31,
+        "fields": {
+            "name": "feminine care"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 32,
+        "fields": {
+            "name": "health & supplements"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 33,
+        "fields": {
+            "name": "over-the-counter medicines"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 34,
+        "fields": {
+            "name": "first aid"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 35,
+        "fields": {
+            "name": "kitchenware"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 36,
+        "fields": {
+            "name": "cookware & bakeware"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 37,
+        "fields": {
+            "name": "dinnerware & tableware"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 38,
+        "fields": {
+            "name": "food storage"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 39,
+        "fields": {
+            "name": "home d\u00e9cor"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 40,
+        "fields": {
+            "name": "lighting"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 41,
+        "fields": {
+            "name": "furniture"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 42,
+        "fields": {
+            "name": "bedding"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 43,
+        "fields": {
+            "name": "bath products"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 44,
+        "fields": {
+            "name": "home improvement"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 45,
+        "fields": {
+            "name": "gardening supplies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 46,
+        "fields": {
+            "name": "outdoor living"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 47,
+        "fields": {
+            "name": "automotive accessories"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 48,
+        "fields": {
+            "name": "consumer electronics"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 49,
+        "fields": {
+            "name": "mobile devices"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 50,
+        "fields": {
+            "name": "computing devices"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 51,
+        "fields": {
+            "name": "audio & headphones"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 52,
+        "fields": {
+            "name": "television & video"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 53,
+        "fields": {
+            "name": "photography equipment"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 54,
+        "fields": {
+            "name": "office supplies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 55,
+        "fields": {
+            "name": "stationery"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 56,
+        "fields": {
+            "name": "educational supplies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 57,
+        "fields": {
+            "name": "art supplies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 58,
+        "fields": {
+            "name": "books & magazines"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 59,
+        "fields": {
+            "name": "musical instruments"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 60,
+        "fields": {
+            "name": "sports equipment"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 61,
+        "fields": {
+            "name": "fitness & exercise"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 62,
+        "fields": {
+            "name": "outdoor recreation"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 63,
+        "fields": {
+            "name": "travel accessories"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 64,
+        "fields": {
+            "name": "luggage"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 65,
+        "fields": {
+            "name": "men's apparel"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 66,
+        "fields": {
+            "name": "women's apparel"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 67,
+        "fields": {
+            "name": "children's apparel"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 68,
+        "fields": {
+            "name": "men's footwear"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 69,
+        "fields": {
+            "name": "women's footwear"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 70,
+        "fields": {
+            "name": "children's footwear"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 71,
+        "fields": {
+            "name": "accessories & bags"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 72,
+        "fields": {
+            "name": "jewelry"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 73,
+        "fields": {
+            "name": "watches"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 74,
+        "fields": {
+            "name": "eyewear"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 75,
+        "fields": {
+            "name": "headwear"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 76,
+        "fields": {
+            "name": "beauty products"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 77,
+        "fields": {
+            "name": "makeup"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 78,
+        "fields": {
+            "name": "fragrances"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 79,
+        "fields": {
+            "name": "eco-friendly products"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 80,
+        "fields": {
+            "name": "organic foods"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 81,
+        "fields": {
+            "name": "specialty & gourmet foods"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 82,
+        "fields": {
+            "name": "ethnic foods"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 83,
+        "fields": {
+            "name": "ready meals"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 84,
+        "fields": {
+            "name": "desserts & ice cream"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 85,
+        "fields": {
+            "name": "nuts & dried fruits"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 86,
+        "fields": {
+            "name": "energy & protein drinks"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 87,
+        "fields": {
+            "name": "home appliances"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 88,
+        "fields": {
+            "name": "batteries & power"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 89,
+        "fields": {
+            "name": "smart home & security"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 90,
+        "fields": {
+            "name": "baby gear"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 91,
+        "fields": {
+            "name": "toys & games"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 92,
+        "fields": {
+            "name": "outdoor toys"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 93,
+        "fields": {
+            "name": "seasonal items"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 94,
+        "fields": {
+            "name": "party supplies"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 95,
+        "fields": {
+            "name": "gift items"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 96,
+        "fields": {
+            "name": "candles & home scents"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 97,
+        "fields": {
+            "name": "car care"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 98,
+        "fields": {
+            "name": "diy & crafts"
+        }
+    },
+    {
+        "model": "shopping.category",
+        "pk": 99,
+        "fields": {
+            "name": "miscellaneous"
+        }
+    }
+]

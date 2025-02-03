@@ -40,6 +40,52 @@ if (SpeechRecognition) {
         }, 4000);
     }
 
+    function showResponse(content, success) {
+        if (!success) {
+            showMessage(content.message, "error");
+            return;
+        }
+
+        switch (content.action) {
+            case "addItem": {
+                let message = "Added " + content.data.length + " item";
+                if (content.data.length > 1) message += "s";
+                showMessage(message, "success");
+            }; break;
+
+            case "removeItem": {
+                let message = "Removed " + content.data.length + " item";
+                if (content.data.length > 1) message += "s";
+                showMessage(message, "success");
+            }; break;
+
+            case "searchItem": {
+                let message = "Found " + content.data.length + " item";
+                if (content.data.length > 1) message += "s";
+                showMessage(message, "success");
+            }; break;
+
+            case "createList": {
+                let message = `Created new list '${content.data.name}'`;
+                showMessage(message, "success");
+            }; break;
+
+            case "deleteList": {
+                let message = `Deleted shopping list '${content.data.name}'`;
+                showMessage(message, "success");
+            }; break;
+
+            case "renameList": {
+                let message = `Renamed shopping list to '${content.data.name}'`;
+                showMessage(message, "success");
+            }; break;
+
+            default: {
+                showMessage(content.message ?? "Something went wrong", "error");
+            }
+        }
+    }
+
     function visualize(stream) {
         if (!audioCtx) {
             audioCtx = new AudioContext();
@@ -101,22 +147,24 @@ if (SpeechRecognition) {
             body: data,
             headers: { "X-CSRFToken": csrfToken, "Content-Type": "application/json" }
         })
-        .then((response) => response.json())
-        .then((data) => {
-            const kind = (data.error) ? "error" : "message";
-            showMessage(data.message, kind);
-            const suggestions = data.suggestions;
-            if (suggestions) {
-                showMessage(suggestions, "info")
-            }
+        .then((response) => {
+            return response.json().then((data) => {
+                return { data: data, success: response.ok };
+            });
+        })
+        .then(({ data, success}) => {
+            console.log("Data:", data);
+            showResponse(data, success);
         })
         .catch((error) => {
             showMessage("An unexpected error occurred.", error);
         });
-    }
+    };
+
     let transcript = '';
 
     function startTimer() {
+        transcript = '';
         recordingTime = 0;
         timerIcon.classList.add("text-primary");
         timeDisplay.textContent = "00:00";
@@ -142,13 +190,13 @@ if (SpeechRecognition) {
     recognition.onend = function() {
         stopTimer();
 
-        console.log("Recognized text:", transcript);
-        sendVoiceCommand(transcript);
+        console.log(`Recognized text: '${transcript}'`);
+        if (transcript !== "") sendVoiceCommand(transcript);
     };
 
     recognition.onresult = function(event) {
         for (let i = event.resultIndex; i < event.results.length; i++) {
-            transcript = event.results[i][0].transcript; 
+            transcript = event.results[i][0].transcript;
         }
     };
 

@@ -6,37 +6,22 @@
     <p>Voice-based shopping list manager with smart suggestions.</p>
 
     {% if request.user.is_authenticated %}
-    <!-- Floating Logout Button -->
     <form action="{% url "user:logout" %}" method="post" class="position-fixed top-0 end-0 m-3">
         {% csrf_token %}
         <button type="submit" class="btn btn-danger">Logout</button>
     </form>
     {% else %}
-    <!-- Register and Login Buttons -->
     <div class="d-flex justify-content-center gap-3 mt-5">
-        <a href="{% url 'user:register' %}" class="btn btn-outline-primary">Register</a>
-        <a href="{% url 'user:login' %}" class="btn btn-outline-secondary">Login</a>
+        <a href="{% url 'user:register' %}" class="btn btn-primary">Register</a>
+        <a href="{% url 'user:login' %}" class="btn btn-secondary">Login</a>
     </div>
     {% endif %}
     
-    <!-- Main Buttons -->
     {% if request.user.is_authenticated %}
     <div class="d-flex justify-content-center gap-3 mt-5">
-        <a href="{% url 'shop:shop' %}" class="btn btn-primary">Start Shopping</a>
-        <a href="{% url 'shop:list' %}" class="btn btn-secondary">Shopping Lists</a>
+        <a href="{% url 'shop:shop' %}" class="btn btn-primary">Voice command</a>
+        <a href="{% url 'shop:list' %}" class="btn btn-secondary">Shopping lists</a>
     </div>
     {% endif %}
 </div>
-
-{% if messages %}
-    <div id="error-messages" class="position-fixed top-0 end-0 m-3" style="z-index: 1050;">
-        {% for message in messages %}
-            <div class="alert {% if message.tags == 'error' %}alert-danger{% else %}alert-success{% endif %} alert-dismissible fade show" role="alert">
-                {{ message }}
-                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-            </div>
-        {% endfor %}
-    </div>
-{% endif %}
-
 {% endblock content %}

@@ -34,6 +34,7 @@ class UserRegistrationView(View):
             return render(request, self.template_name, context)
 
         if User.objects.filter(email=email).exists():
+            messages.error(request, "Email already registered")
             return render(request, self.template_name, context)
 
         user = User.objects.create_user(username=username, password=password, email=email)

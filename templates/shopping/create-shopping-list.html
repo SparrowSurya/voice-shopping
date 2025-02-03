@@ -8,7 +8,7 @@
         <h1 class="h4 mb-4 text-center">Create New Shopping List</h1>
         <form action="{% url 'shop:create' %}" method="post">
             {% csrf_token %}
-            <!-- Name Field -->
+
             <div class="mb-3">
                 <label for="id_name" class="form-label">Name</label>
                 <input 
@@ -19,9 +19,10 @@
                     placeholder="Enter list name" 
                     required>
             </div>
-            <!-- Submit Button -->
-            <div class="text-center">
-                <button type="submit" class="btn btn-primary w-100">Create</button>
+
+            <div class="text-center d-flex justify-content-between">
+                <button type="button" class="btn btn-secondary" onclick="window.history.back()">Cancel</button>
+                <button type="submit" class="btn btn-primary">Create</button>
             </div>
         </form>
     </div>

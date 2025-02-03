@@ -10,17 +10,17 @@
     <form action="{% url "shop:checklist" shoplist.id %}" method="post">
         {% csrf_token %}
         <div class="list-group mb-4">
-            {% for item in items %}
+            {% for shopitem in items %}
                 <div class="list-group-item d-flex justify-content-between align-items-center">
                     <label class="form-check-label">
                         <input
                             type="checkbox"
                             class="form-check-input me-2"
                             name="items"
-                            value="{{ item.id }}"
-                            {% if item.purchased %}checked disabled{% endif %}
+                            value="{{ shopitem.id }}"
+                            {% if shopitem.purchased %}checked disabled{% endif %}
                         >
-                        {{ item.name }} ({{ item.quantity }} {{ item.unit }})
+                        {{ shopitem.item.name }} ({{ shopitem.quantity }} {{ shopitem.item.measurement }})
                     </label>
                     {% if item.purchased %}
                         <span class="badge bg-success">Purchased</span>
@@ -33,10 +33,12 @@
             {% endfor %}
         </div>
 
-        <!-- Buttons for Done and Cancel -->
+
         <div class="d-flex justify-content-between">
-            <a href="{% url 'shop:list' %}" class="btn btn-secondary">Cancel</a>
+            <button type="button" class="btn btn-secondary" onclick="window.history.back()">Cancel</button>
+            {% if items|length != 0 %}
             <button type="submit" class="btn btn-primary">Done</button>
+            {% endif %}
         </div>
     </form>
 </div>

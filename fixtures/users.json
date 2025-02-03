@@ -1,0 +1,18 @@
+[
+    {
+        "model": "users.user",
+        "pk": 1,
+        "fields": {
+            "password": "pbkdf2_sha256$870000$FALJYjAsdVhHIwaHSTCem0$xSCf5TVpmEE6Ql1GReoPY1ZapW7arsSX6F9KGzBUBo0=",
+            "last_login": null,
+            "is_superuser": true,
+            "username": "admin",
+            "email": "admin@example.com",
+            "is_staff": true,
+            "is_active": true,
+            "date_joined": "2025-02-02T14:00:56.738Z",
+            "groups": [],
+            "user_permissions": []
+        }
+    }
+]

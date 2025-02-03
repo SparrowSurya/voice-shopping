@@ -13,10 +13,10 @@ Delete Item from List
         <div class="card-body">
             <form action="{% url 'shop:delete-item' shopitem.shoplist.id shopitem.id %}" method="post">
                 {% csrf_token %}
-                <p class="card-text">Are you sure you want to delete the item <strong>{{ shopitem.name }}</strong>?</p>
+                <p class="card-text">Are you sure you want to delete the item <strong>{{ shopitem.item.name }}</strong>?</p>
                 <div class="d-flex justify-content-between">
                     <button type="submit" class="btn btn-danger">Delete</button>
-                    <a href="{% url 'shop:checklist' shopitem.shoplist.id %}" class="btn btn-secondary">Cancel</a>
+                    <button type="button" class="btn btn-secondary" onclick="window.history.back()">Cancel</button>
                 </div>
             </form>
         </div>

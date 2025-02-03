@@ -42,5 +42,6 @@
 </head>
 <body>
     {% block content %}{% endblock content%}
+    {% include "messages.html" with messages=messages %}
 </body>
 </html>
