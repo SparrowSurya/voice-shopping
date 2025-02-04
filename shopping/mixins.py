@@ -49,7 +49,8 @@ class CommandResponseMixin:
         for item in items:
             item_obj = Item.objects.filter(name__iexact=item["name"]).first()
             if item_obj and item["quantity"] <= item_obj.quantity:
-                available_items.append((item_obj, item))
+                if ShopItem.objects.filter(shoplist=shoplist, item=item_obj).first() is None:
+                    available_items.append((item_obj, item))
 
         new_items = [
             ShopItem.objects.create(
@@ -62,7 +63,7 @@ class CommandResponseMixin:
 
         item_serializer = serializers.ShopItemSerializer(new_items, many=True)
         data = {"data": item_serializer.data, "total": len(items)}
-        if suggestions:
+        if suggestions and new_items:
             data["suggestions"] = suggestions
         return Response(data, status.HTTP_200_OK)
 
