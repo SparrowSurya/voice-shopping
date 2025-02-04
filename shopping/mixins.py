@@ -14,8 +14,6 @@ class CommandResponseMixin:
         try:
             result = utils.process_command(text_command, settings.MODEL)
         except Exception:
-            import traceback
-            print(traceback.format_exc())
             data = {"message": "unable to process the command"}
             return Response(data, status.HTTP_400_BAD_REQUEST)
 
@@ -26,7 +24,7 @@ class CommandResponseMixin:
         action = result.get("action", "")
 
         if action == "addItem":
-            response = self.add_item(request, *result["items"])
+            response = self.add_item(request, *result["items"], suggestions=result.get("suggestions"))
         elif action == "removeItem":
             response = self.remove_item(request, *result["items"])
         elif action == "searchItem":
@@ -44,7 +42,7 @@ class CommandResponseMixin:
         response.data["action"] = action
         return response
 
-    def add_item(self, request, *items):
+    def add_item(self, request, *items, suggestions=None):
         shoplist = Shoplist.objects.get_or_create_recent(user=request.user)
 
         available_items = []
@@ -64,6 +62,8 @@ class CommandResponseMixin:
 
         item_serializer = serializers.ShopItemSerializer(new_items, many=True)
         data = {"data": item_serializer.data, "total": len(items)}
+        if suggestions:
+            data["suggestions"] = suggestions
         return Response(data, status.HTTP_200_OK)
 
 

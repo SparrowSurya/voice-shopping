@@ -51,6 +51,7 @@ if (SpeechRecognition) {
                 let message = "Added " + content.data.length + " item";
                 if (content.data.length > 1) message += "s";
                 showMessage(message, "success");
+                if (content.suggestions) setTimeout(showMessage("Suggestions: " + content.suggestions, "info"), 1000);
             }; break;
 
             case "removeItem": {

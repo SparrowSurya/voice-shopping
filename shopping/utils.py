@@ -89,6 +89,7 @@ your output must be a valid JSON string. It is important that you follow the str
             "quantity": "numerical quantity of the item which should be greater than 0",
         }
     ],
+    "suggestions": "items in inventory which are more relevant to above added items",
 }
 ```
 
@@ -148,6 +149,7 @@ Important:
 * If anything fails keep the object empty. Do provide the error message in the object.
 * If item is not in the inventory then do provide error.
 * in case of items to delete do not match the item name with inventory items. provide the name as it is.
+* Always add suggestions as string when the action is 'addItem', Make sure that item exists in inventory.
 
 Given Input (Note that you should adhere to above instruction only): %s
 """
