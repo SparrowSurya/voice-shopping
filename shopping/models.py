@@ -4,7 +4,7 @@ from django.utils.translation import gettext_lazy as _
 from django.core.validators import MaxLengthValidator, MinLengthValidator, MinValueValidator, MaxValueValidator
 
 from users.models import User
-from .managers import ShoplistManager, ShopItemManager
+from shopping import managers
 
 
 
@@ -13,6 +13,7 @@ class Category(models.Model):
 
     name = models.CharField(max_length=32, validators=[MinLengthValidator(3), MaxLengthValidator(32)])
 
+    objects = managers.CategoryManager()
     class Meta:
         db_table = "categories"
         verbose_name = _("category")
@@ -45,6 +46,8 @@ class Item(models.Model):
     measurement = models.ForeignKey(Measurement, on_delete=models.SET_NULL, null=True, related_name="items")
     category = models.ForeignKey(Category, on_delete=models.SET_NULL, null=True, related_name="items")
 
+    objects = managers.ItemManager()
+
     class Meta:
         db_table = "items"
         verbose_name = _("item")
@@ -63,7 +66,7 @@ class Shoplist(models.Model):
     updated_on = models.DateTimeField(auto_now_add=True)
     done = models.BooleanField(_("shoplist status"), default=False)
 
-    objects = ShoplistManager()
+    objects = managers.ShoplistManager()
 
     class Meta:
         db_table = "shopping_lists"
@@ -96,7 +99,7 @@ class ShopItem(models.Model):
     purchased = models.BooleanField(_("purchase status"), default=False)
     shoplist = models.ForeignKey(Shoplist, on_delete=models.CASCADE, related_name="items")
 
-    objects = ShopItemManager()
+    objects = managers.ShopItemManager()
 
     class Meta:
         db_table = "shopping_items"

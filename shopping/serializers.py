@@ -64,3 +64,10 @@ class ShopItemSerializer(serializers.Serializer):
     class Meta:
         model = models.ShopItem
         fields = ["item", "quantity"]
+
+
+class AddRawItemsSerializer(serializers.Serializer):
+    """User provided items."""
+
+    name = serializers.CharField()
+    quantity = serializers.DecimalField(5, 2)

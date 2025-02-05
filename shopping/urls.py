@@ -22,4 +22,6 @@ urlpatterns = [
     path("<int:pk1>/delete/<int:pk>", views.ShopitemDeleteView.as_view(), name="delete-item"),
 
     path("<int:pk>/checklist", views.ShoppingView.as_view(), name="checklist"),
+
+    path("<int:pk>/add-bulk/", api_views.AddItemsAPIView.as_view(), name="add-bulk")
 ]

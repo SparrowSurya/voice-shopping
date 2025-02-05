@@ -6,7 +6,8 @@ from rest_framework.parsers import MultiPartParser, FormParser, JSONParser
 
 from . import utils
 from . import mixins
-from .serializers import AudioFileSerializer, AudioTextSerializer
+from . import models
+from . import serializers
 
 
 class AudioUploadView(APIView, mixins.CommandResponseMixin):
@@ -15,7 +16,7 @@ class AudioUploadView(APIView, mixins.CommandResponseMixin):
     parser_classes = (MultiPartParser, FormParser)
 
     def post(self, request, *args, **kwargs):
-        serializer = AudioFileSerializer(data=request.data)
+        serializer = serializers.AudioFileSerializer(data=request.data)
         if not serializer.is_valid():
             return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
@@ -33,7 +34,7 @@ class AudioTextUploadView(APIView, mixins.CommandResponseMixin):
     parser_classes = (JSONParser,)
 
     def post(self, request, *args, **kwargs):
-        serializer = AudioTextSerializer(data=request.data)
+        serializer = serializers.AudioTextSerializer(data=request.data)
         if not serializer.is_valid():
             return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
@@ -42,3 +43,26 @@ class AudioTextUploadView(APIView, mixins.CommandResponseMixin):
             return Response({"error": "No text provided."}, status=status.HTTP_400_BAD_REQUEST)
 
         return self.process_command(request, text)
+
+
+
+class AddItemsAPIView(APIView):
+
+    permission_classes = [IsAuthenticated]
+    parser_classes = (JSONParser,)
+
+    def post(self, request, *args, **kwargs):
+        serializer = serializers.AddRawItemsSerializer(data=request.data)
+        if serializer.is_valid():
+            new_items = []
+            shoplist = models.Shoplist.objects.get(pk=kwargs["pk"])
+            items = serializer.validated_data["text"]
+            for item in items:
+                item_obj = models.Item.objects.matches(item["name"])
+                if item_obj and item["quantity"] > 0 and item["quantity"] < item_obj.quantity:
+                    new_items.append(
+                        models.ShopItem.objects.create(item=item_obj, quantity=item["quantity"], shoplist=shoplist)
+                    )
+
+            items_serializer = serializers.ShopItemSerializer(new_items, many=True)
+            return Response(items_serializer.data, status.HTTP_200_OK)

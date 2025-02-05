@@ -1,4 +1,5 @@
 from django.conf import settings
+from django.urls import reverse
 
 from rest_framework import status
 from rest_framework.response import Response
@@ -6,6 +7,8 @@ from rest_framework.response import Response
 from . import utils
 from . import serializers
 from .models import ShopItem, Shoplist, Item
+
+
 
 
 class CommandResponseMixin:
@@ -45,25 +48,41 @@ class CommandResponseMixin:
         return response
 
     def add_item(self, request, *items):
-        shoplist = Shoplist.objects.get_or_create_recent(user=request.user)
+        shoplist, *_ = Shoplist.objects.get_or_create_recent(user=request.user)
 
-        available_items = []
+        invalid = []
+        duplicates = []
+        available = []
+        limited = []
+        unavailable = []
+
         for item in items:
-            item_obj = Item.objects.filter(name__iexact=item["name"]).first()
-            if item_obj and item["quantity"] <= item_obj.quantity:
-                available_items.append((item_obj, item))
+            item_obj = Item.objects.matches(item["name"])
 
-        new_items = [
-            ShopItem.objects.create(
-                shoplist=shoplist,
-                item=item_obj,
-                quantity=item["quantity"],
-            )
-            for item_obj, item in available_items
-        ]
+            if item_obj:
+                if shoplist.items.filter(item__name__iexact=item["name"]):
+                    duplicates.append(item)
 
-        item_serializer = serializers.ShopItemSerializer(new_items, many=True)
-        data = {"data": item_serializer.data, "total": len(items)}
+                if item["quantity"] <= 0:
+                    invalid.append(item)
+                elif item["quantity"] <= item_obj.quantity:
+                    available.append(item)
+                else:
+                    limited.append(item)
+            else:
+                unavailable.append(item)
+
+        data = {
+            "data": {
+                "duplicates": duplicates,
+                "available": available,
+                "limited": limited,
+                "unavailable": unavailable,
+                "invalid": invalid,
+            },
+            "shoplist": shoplist.name,
+            "url": reverse("shop:add-bulk", kwargs={'pk': shoplist.pk}),
+        }
         return Response(data, status.HTTP_200_OK)
 
 

@@ -79,14 +79,20 @@ Inventory: %s
 Output:
 your output must be a valid JSON string. It is important that you follow the structure provided below for the operations mentioned above.
 
-1. adding one or more items to list
+1. Adding one or more items to list
+
+Related Instructions:
+* Try to match the item name with one present in inventory. If it do not matches with any inventory item then provide the name as it is. Do not provide any error related to this case.
+* quantity should be a positive non zero quantity. If wrong then ignore the item. Do not provide your own error.
+
+JSON:
 ```
 {
     "action": "addItem",
     "items": [
         {
-            "name": "name of the item which cannot be empty",
-            "quantity": "numerical quantity of the item which should be greater than 0",
+            "name": "Non empty string represents item name",
+            "quantity": "numerical quantity representing item measurement",
         }
     ],
 }
